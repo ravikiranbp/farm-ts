@@ -27,7 +27,7 @@ export function CustomersPage() {
           <TableBody>{(data?.items ?? []).map((c) => (
             <TableRow key={c.id} className="border-line" data-testid="customer-row">
               <TableCell><Link to={`/staff/customers/${c.id}`} className="font-mono text-xs text-champagne hover:underline">{c.ref}</Link></TableCell>
-              <TableCell><Link to={`/staff/customers/${c.id}`}>{c.name}</Link>{c.is_sample && <span className="ml-1 text-[9px] text-steel">SAMPLE</span>}</TableCell><TableCell>{c.mobile}</TableCell>
+              <TableCell><Link to={`/staff/customers/${c.id}`}>{c.name}</Link></TableCell><TableCell>{c.mobile}</TableCell>
               <TableCell className="hidden text-steel sm:table-cell">{[c.area, c.city].filter(Boolean).join(", ")}</TableCell><TableCell className="hidden text-xs text-steel md:table-cell">{fmtDate(c.created_at)}</TableCell>
             </TableRow>))}</TableBody></Table>
         {isLoading ? <Empty text="Loading…" /> : !data?.items.length && <Empty text="No customers found" />}

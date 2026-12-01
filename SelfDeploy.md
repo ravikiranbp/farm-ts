@@ -776,6 +776,12 @@ they pass through the Function like normal visitors.
 ### I9. Updating later
 
 - `git push` to `main` → Cloudflare Pages rebuilds the website and Render rebuilds the API automatically.
+- `https://vtechelevators.in/robots.txt` points search engines to the sitemap at
+  `https://vtechelevators.in/sitemap.xml`. The Pages Function generates the sitemap from
+  public routes and currently published products; it requires the API to be available.
+  Submit the sitemap URL in Google Search Console after deployment. Staff, login, and
+  private quotation-share URLs are not listed. A sitemap does not guarantee indexing
+  and does not prevent unlisted URLs from being indexed.
 
 ### I10. Troubleshooting
 

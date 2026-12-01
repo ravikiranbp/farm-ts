@@ -140,7 +140,7 @@ export function ProjectsPage() {
 					{projects.filter((p) => f === "All" || p.building_type === f).map((p) => (
 						<button key={p.id} onClick={() => setOpen(p)} className="card-lift overflow-hidden rounded-xl border border-line bg-panel text-left" data-testid="project-card">
 							<img src={p.photos[0]} alt={p.name} className="h-56 w-full object-cover" loading="lazy" />
-							<div className="p-4"><div className="flex items-center justify-between"><h3 className="font-heading text-lg font-semibold">{p.name}</h3>{p.is_sample && <span className="text-[10px] text-steel">SAMPLE</span>}</div>
+							<div className="p-4"><div className="flex items-center justify-between"><h3 className="font-heading text-lg font-semibold">{p.name}</h3></div>
 								<p className="text-sm text-steel">{p.location}</p><p className="mt-2 text-xs text-champagne">{p.building_type} · {p.lift_category} · {p.floors} floors · {p.lifts_count} lift(s)</p></div>
 						</button>
 					))}

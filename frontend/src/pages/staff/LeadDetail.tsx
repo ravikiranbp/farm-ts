@@ -95,7 +95,6 @@ export default function LeadDetail() {
         <StatusBadge status={l.status} testId="lead-status-badge" />
         {l.archived && <StatusBadge status="Archived" />}
         {l.possible_duplicate && <span className="text-xs text-amber-300">Possible duplicate of {l.duplicate_of}</span>}
-        {l.is_sample && <span className="text-xs text-steel">SAMPLE RECORD</span>}
         <span className="text-xs text-steel">Owner: <b className="text-platinum" data-testid="lead-owner">{l.assigned_name ?? "Unassigned"}</b></span>
         <Link to={`/staff/customers/${l.customer_id}`} className="text-xs text-gold hover:underline" data-testid="customer-profile-link">Customer profile ({data.customer?.ref}) →</Link>
       </div>
