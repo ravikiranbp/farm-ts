@@ -88,7 +88,7 @@ export default function Leads({ approvals }: { approvals?: boolean }) {
               const overdue = l.next_followup_at && l.next_followup_at < new Date().toISOString();
               return (
                 <TableRow key={l.id} className="border-line hover:bg-elev/60" data-testid="lead-row">
-                  <TableCell><Link to={`/staff/leads/${l.id}`} className="font-mono text-xs text-champagne hover:underline" data-testid={`lead-link-${l.ref}`}>{l.ref}</Link>{l.is_sample && <span className="ml-1 text-[9px] text-steel">SAMPLE</span>}</TableCell>
+                  <TableCell><Link to={`/staff/leads/${l.id}`} className="font-mono text-xs text-champagne hover:underline" data-testid={`lead-link-${l.ref}`}>{l.ref}</Link></TableCell>
                   <TableCell><Link to={`/staff/leads/${l.id}`} className="hover:text-champagne">{l.name}</Link><div className="text-xs text-steel">{l.mobile} · {l.area || l.city}</div>{l.possible_duplicate && <div className="text-[10px] text-amber-300">Possible duplicate of {l.duplicate_of}</div>}</TableCell>
                   <TableCell className="hidden text-xs text-steel md:table-cell">{l.lift_type || "—"}<br />{l.source}</TableCell>
                   <TableCell><StatusBadge status={l.status} /></TableCell>
